@@ -1,0 +1,12 @@
+# format=machine-manifest
+
+machine: d2-battery-charger
+display_name: ISDT D2 dual AC/DC smart battery charger
+
+# Local documents:
+#   D2_en.pdf   D2 Smart Charger operating instructions (EN). The PDF's embedded font maps to shifted
+#               characters, so D2_en.md is unreadable text; read the PDF itself until a clean copy is found.
+
+# Registered web links — cite by id; content lives on the external site unless
+# mirrored under web/*.md or committed as a local PDF + .md pair.
+web: []
