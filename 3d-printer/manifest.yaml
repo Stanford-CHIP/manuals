@@ -1,0 +1,11 @@
+# format=machine-manifest
+
+machine: 3d-printer
+display_name: Prusa 3D printers (CORE One, XL); filament and material reference
+
+# Local documents:
+#   Filament_Material_Guide.pdf   One-page filament material guide (image only, no extractable text; open the PDF)
+
+# Registered web links — cite by id; content lives on the external site unless
+# mirrored under web/*.md or committed as a local PDF + .md pair.
+web: []
