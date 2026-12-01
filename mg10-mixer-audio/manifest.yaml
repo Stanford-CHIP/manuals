@@ -1,0 +1,11 @@
+# format=machine-manifest
+
+machine: mg10-mixer-audio
+display_name: Yamaha MG10XU mixing console
+
+# Local documents:
+#   MG10XU_owners_manual_En_B0.pdf   Yamaha MG10XU / MG10X / MG10 Owner's Manual (EN)
+
+# Registered web links — cite by id; content lives on the external site unless
+# mirrored under web/*.md or committed as a local PDF + .md pair.
+web: []
