@@ -1,0 +1,26 @@
+# format=machine-manifest
+
+machine: belt-disc-sander
+display_name: Powermatic 31A combination belt/disc sander (6 x 48 in belt, 12 in disc); CHIP unit is the 2 HP 3-phase 230/460V model, stock no. 1791292K
+
+# Local documents:
+#   31A-sander-manual-rev-H2.pdf   Powermatic Operating Instructions and Parts Manual, Model 31A, Part No. M-0460267, Rev H2 10/2018
+#                                  (covers 1-phase 1791291K and 3-phase 1791292K; copy hosted by Purdue BIDC, not found on powermatic.com)
+
+# Registered web links — cite by id; content lives on the external site unless
+# mirrored under web/*.md or committed as a local PDF + .md pair.
+web:
+  - id: purdue-31a-manual
+    title: Powermatic 31A Operating Instructions and Parts Manual (Rev H2), Purdue BIDC copy
+    url: https://www.purdue.edu/bidc/wp-content/uploads/2022/07/31A_Sander_Manual-1.pdf
+    kind: reference
+    format: pdf
+    notes: Source of the local PDF; same Rev H2 manual is also hosted by George Fox University (multi-language, 96 pages)
+    retrieved: 2026-11-30
+  - id: powermatic-site
+    title: Powermatic (manufacturer)
+    url: https://www.powermatic.com
+    kind: reference
+    format: page
+    notes: Technical service 1-800-274-6846 (manual p. 2); no manual download found on the site
+    retrieved: 2026-11-30
