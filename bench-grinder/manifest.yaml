@@ -1,0 +1,40 @@
+# format=machine-manifest
+
+machine: bench-grinder
+display_name: Baldor-Reliance 712 bench grinder (7 in x 1 in wheels, 5/8 in arbor, 1/2 HP, 3600 RPM, 115V 1-phase)
+
+# Local documents:
+#   MN903.pdf                            Baldor Instruction Manual for Grinders (MN903, 9/03); the manual listed in the 712 parts list
+#   712-product-information-packet.pdf   ABB/Baldor product information packet for cat. no. 712 (nameplate, parts list, accessories)
+
+# Registered web links — cite by id; content lives on the external site unless
+# mirrored under web/*.md or committed as a local PDF + .md pair.
+web:
+  - id: baldor-mn903
+    title: Baldor MN903 Instruction Manual for Grinders (download)
+    url: https://www.baldor.com/mvc/DownloadCenter/Files/MN903
+    kind: reference
+    format: pdf
+    notes: Source of the local MN903.pdf
+    retrieved: 2026-11-30
+  - id: baldor-712-catalog
+    title: Baldor catalog page, 712 grinder
+    url: https://www.baldor.com/catalog/712
+    kind: product
+    format: page
+    notes: Timed out when checked; specs taken from the product information packet
+    retrieved: 2026-11-30
+  - id: penntool-712
+    title: Penn Tool Co. listing for Baldor 712 (source of the product information packet)
+    url: https://penntoolco.com/baldor-industrial-grinder-7-inch-1-2-hp-3600-rpm-1-phase-115v-712
+    kind: reference
+    format: page
+    notes: Lists "Supplied with 36 & 60 grit wheels" and eye shield; packet at /content/712-product-information-packet.pdf
+    retrieved: 2026-11-30
+  - id: purchase-list-sheet
+    title: CHIP Equipment - Purchase Lists & Maintenance, Bench Grinder tab (Google Sheet)
+    url: https://docs.google.com/spreadsheets/d/1Jvj1QprOdbAly1tXXc7k_fdsHQdv2QiQeZu4yF_q6Z8/edit#gid=13
+    kind: reference
+    format: page
+    notes: Buy list and maintenance schedule built from the in-repo documents
+    retrieved: 2026-11-30
