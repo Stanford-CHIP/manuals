@@ -3,6 +3,10 @@
 machine: epilog-fusion-pro
 display_name: Epilog Fusion Pro laser series
 
+# Local documents:
+#   fusionpro-manual-web.pdf               Epilog Fusion Pro Laser System Manual, Model 16000
+#   before-you-cut-checklist-65x120mm.svg  CHIP "before you cut" checklist label (65 x 120 mm)
+
 # Registered web links — cite by id; content lives on the external site unless
 # mirrored under web/*.md or committed as a local PDF + .md pair.
 web:

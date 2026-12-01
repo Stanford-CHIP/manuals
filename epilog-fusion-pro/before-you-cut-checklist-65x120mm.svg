@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="65mm" height="120mm" viewBox="0 0 650 1200">
+<g id="Background"><rect width="650" height="1200" fill="#FFFFFF"/><rect x="12" y="12" width="626" height="1176" rx="18" fill="none" stroke="#1A1A1A" stroke-width="6"/></g>
+<g id="Logo" transform="translate(210.0,34) scale(0.4580915904342509)"><path d="M431.48,112.647v-24.027L148.363,3.022l-28.164,22.672-20.902-11.558L3.461,86.95v106.785l208.138,55.319,287.023-61.067v-64.466l-67.143-10.874ZM487.151,133.284v41.07l-55.671-25.859v-24.228l55.671,9.016ZM206.012,235.698l-163.875-43.554,163.875-14.623v58.177ZM217.483,176.498l207.239-18.492,50.167,23.302-257.406,54.766v-59.576ZM217.483,89.611l202.525,32.799v24.499l-202.525,18.071v-75.369ZM420.008,110.789l-206.358-33.42-16.565-9.16V29.737l222.924,67.4v13.653ZM150.841,15.756l36.164,10.934h-1.392v35.176l-54.569-30.175,19.797-15.935ZM100.286,27.792l105.725,58.463v79.749L14.932,183.054v-90.413L100.286,27.792Z" fill="#1A1A1A"/></g>
+<g id="Title"><text x="325.0" y="218" font-family="Helvetica, Arial, sans-serif" font-size="58" font-weight="bold" fill="#1A1A1A" text-anchor="middle">BEFORE YOU CUT</text></g>
+<g id="Check_Externally">
+<rect x="36" y="258" width="578" height="54" rx="8" fill="#1A1A1A"/>
+<text x="325.0" y="295" font-family="Helvetica, Arial, sans-serif" font-size="26" font-weight="bold" fill="#FFFFFF" text-anchor="middle" letter-spacing="2">CHECK EXTERNALLY</text>
+<rect x="48" y="339" width="34" height="34" rx="5" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="4"/>
+<text x="104" y="368" font-family="Helvetica, Arial, sans-serif" font-size="31" font-weight="normal" fill="#1A1A1A" text-anchor="start">Air compressor on <tspan font-weight="bold">AUTO</tspan></text>
+<rect x="48" y="405" width="34" height="34" rx="5" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="4"/>
+<text x="104" y="434" font-family="Helvetica, Arial, sans-serif" font-size="31" font-weight="normal" fill="#1A1A1A" text-anchor="start">Air compressor at <tspan font-weight="bold">30 PSI</tspan></text>
+<rect x="48" y="471" width="34" height="34" rx="5" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="4"/>
+<text x="104" y="500" font-family="Helvetica, Arial, sans-serif" font-size="31" font-weight="normal" fill="#1A1A1A" text-anchor="start">Using a material the</text>
+<text x="104" y="538" font-family="Helvetica, Arial, sans-serif" font-size="31" font-weight="normal" fill="#1A1A1A" text-anchor="start">Fusion Pro CO2 laser</text>
+<text x="104" y="576" font-family="Helvetica, Arial, sans-serif" font-size="31" font-weight="normal" fill="#1A1A1A" text-anchor="start"><tspan font-style="italic" font-weight="bold">can</tspan> engrave/cut</text>
+</g>
+<g id="Epilog_Dashboard">
+<rect x="36" y="634" width="578" height="54" rx="8" fill="#1A1A1A"/>
+<text x="325.0" y="671" font-family="Helvetica, Arial, sans-serif" font-size="26" font-weight="bold" fill="#FFFFFF" text-anchor="middle" letter-spacing="2">EPILOG DASHBOARD</text>
+<rect x="48" y="715" width="34" height="34" rx="5" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="4"/>
+<text x="104" y="744" font-family="Helvetica, Arial, sans-serif" font-size="31" font-weight="normal" fill="#1A1A1A" text-anchor="start">Auto Focus set to</text>
+<text x="104" y="782" font-family="Helvetica, Arial, sans-serif" font-size="31" font-weight="normal" fill="#1A1A1A" text-anchor="start">Thickness or Plunger</text>
+<rect x="48" y="819" width="34" height="34" rx="5" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="4"/>
+<text x="104" y="848" font-family="Helvetica, Arial, sans-serif" font-size="31" font-weight="normal" fill="#1A1A1A" text-anchor="start">Speed / power / frequency</text>
+<text x="104" y="886" font-family="Helvetica, Arial, sans-serif" font-size="31" font-weight="normal" fill="#1A1A1A" text-anchor="start">set for your material</text>
+<rect x="48" y="923" width="34" height="34" rx="5" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="4"/>
+<text x="104" y="952" font-family="Helvetica, Arial, sans-serif" font-size="31" font-weight="normal" fill="#1A1A1A" text-anchor="start">Air Assist clicked on</text>
+</g>
+<g id="Footer"><line x1="60" y1="1004" x2="590" y2="1004" stroke="#D7262B" stroke-width="3"/><text x="325.0" y="1095.0" font-family="Helvetica, Arial, sans-serif" font-size="40" font-weight="bold" fill="#D7262B" text-anchor="middle">NEVER WALK AWAY</text><text x="325.0" y="1133.0" font-family="Helvetica, Arial, sans-serif" font-size="24" font-weight="normal" fill="#1A1A1A" text-anchor="middle">Stay with the laser the entire job</text></g>
+</svg>
