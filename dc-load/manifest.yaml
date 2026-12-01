@@ -1,0 +1,19 @@
+# format=machine-manifest
+
+machine: dc-load
+display_name: ITECH IT6532C DC power supply and DC electronic loads (ITECH IT8500+, IT-E500, Maynuo M97), with AC input connector datasheets
+
+# Local documents:
+#   IT6500.pdf                                 ITECH IT6500C Series User Manual (covers the IT6532C power supply)
+#   1777736.pdf                                Phoenix Contact PC 5/3-ST1-7,62 plug (order no. 1777736), AC input plug for the IT6532C
+#   ECH762R-XXP.pdf                            Dinkle ECH762R-XXP PCB connector socket datasheet
+#   IT8500+ Series.pdf                         ITECH IT8500+ programmable DC electronic load brochure
+#   itech-8500-manual.pdf                      ITECH IT8500+ series user manual
+#   it-e500-series_user-manual_2095304.pdf     ITECH IT-E500 series power dissipater user manual
+#   mayuno.pdf                                 Maynuo M97 series programmable DC electronic load user's guide
+#   itech-6500-images/                         Photos of the IT6532C (AC input connector, output lugs, sense terminals)
+#   notes/                                     Lab notes (120V operation, AC input plug, power cords)
+
+# Registered web links — cite by id; content lives on the external site unless
+# mirrored under web/*.md or committed as a local PDF + .md pair.
+web: []
