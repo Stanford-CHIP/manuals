@@ -1,0 +1,40 @@
+# format=machine-manifest
+
+machine: buffer
+display_name: Baldor-Reliance 333B buffer (8 in cloth wheels, 3/4 in arbor, 3/4 HP, 3600 RPM, 115/230V 1-phase) on Baldor cast-iron stand
+
+# Local documents:
+#   MN906.pdf                             Baldor Instruction Manual for Buffers (MN906, 6/13); the manual listed in the 333B parts list
+#   333B-product-information-packet.pdf   ABB/Baldor product information packet for cat. no. 333B (nameplate, parts list, accessories)
+
+# Registered web links — cite by id; content lives on the external site unless
+# mirrored under web/*.md or committed as a local PDF + .md pair.
+web:
+  - id: baldor-mn906
+    title: Baldor MN906 Instruction Manual for Buffers (download)
+    url: https://www.baldor.com/mvc/DownloadCenter/Files/MN906
+    kind: reference
+    format: pdf
+    notes: Source of the local MN906.pdf
+    retrieved: 2026-12-05
+  - id: penntool-333b
+    title: Penn Tool Co. listing for Baldor 333B (source of the product information packet)
+    url: https://www.penntoolco.com/baldor-industrial-buffer-8-diameter-3-4-hp-3600-rpm-1-phase-115-230v-333b/
+    kind: reference
+    format: page
+    notes: Lists wheel width 3/8 to 1-1/4 in; "includes flanges and nuts but does not include wheels"; packet at /content/333B-product-information-packet.pdf
+    retrieved: 2026-12-05
+  - id: tptools-8453-35
+    title: TP Tools Baldor 3/4HP Buffer and Baldor Cast-Iron Stand (item 8453-35), the package CHIP bought
+    url: https://www.tptools.com/Baldor-3and4HP-Buffer-and-Baldor-Cast-Iron-Stand,7251.html
+    kind: product
+    format: page
+    notes: 3/4 HP, 3600 RPM, 4.8 A 115V, 3/4 in arbor, 8 in wheels; stand 33 in tall; buffer model not named on the page (specs match the 333B)
+    retrieved: 2026-12-05
+  - id: purchase-list-sheet
+    title: CHIP Equipment - Purchase Lists & Maintenance, Buffer tab (Google Sheet)
+    url: https://docs.google.com/spreadsheets/d/1Jvj1QprOdbAly1tXXc7k_fdsHQdv2QiQeZu4yF_q6Z8/edit#gid=384996585
+    kind: reference
+    format: page
+    notes: Buy list and maintenance schedule built from the in-repo documents
+    retrieved: 2026-12-05

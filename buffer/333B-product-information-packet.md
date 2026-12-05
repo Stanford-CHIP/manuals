@@ -1,0 +1,280 @@
+# format=manual-md
+
+title: 333B-product-information-packet
+source_pdf: 333B-product-information-packet.pdf
+machine: buffer
+pages: 9
+
+---
+
+# 333B-product-information-packet
+
+## Page 1
+
+Product Information Packet
+
+333B
+
+.75HP,3600RPM,1PH,60HZ,3524C,BUFF
+Copyright © All product information within this document is subject to ABB Motors and Mechanical Inc. copyright © protection, unless otherwise noted.
+
+## Page 2
+
+Page 2 of 10
+                                                                  Product Information Packet: 333B - .75HP,3600RPM,1PH,60HZ,3524C,BUFF
+Part Detail
+Revision:
+BG
+Status:
+PRD/A
+Change #:
+Proprietary:
+No
+Type:
+AC
+Elec. Spec:
+G8WG0011
+CD Diagram:
+CD0279
+Mfg Plant:
+Mech. Spec:
+G8-169
+Layout:
+G8LY0169
+Poles:
+02
+Created Date:
+08-08-2007
+Base:
+RG
+Eff. Date:
+05-14-2019
+Leads:
+4#18  ALL LDS 9" FROM,0#0  ENDTURNS                        Y
+Specs
+Nameplate Output:
+.75
+Product Style:
+BUFFER
+
+## Page 3
+
+Page 3 of 10
+                                                                  Product Information Packet: 333B - .75HP,3600RPM,1PH,60HZ,3524C,BUFF
+Nameplate NP3352L
+CAT.NO. 333B
+HP .75
+VOLTS 115/230
+PHASE 1
+AMPS 4.8/2.4
+HZ 60
+RPM 3600
+SER.NO
+SPEC. G8-169-11
+BLANK
+
+## Page 4
+
+Page 4 of 10
+                                                                  Product Information Packet: 333B - .75HP,3600RPM,1PH,60HZ,3524C,BUFF
+Parts List
+Part Number
+Description
+Quantity
+SA037655
+SA G8-169-11
+1.000 EA
+RA033680
+RA G8-169-11
+1.000 EA
+OC3016F12SP
+CYL OIL CAP 16MFD/370V
+1.000 EA
+G8BA3000
+G8 & G10 BASE
+1.000 EA
+19XX2510A14
+1/4-10 X 7/8 HEX HD PLASTITE SCREW
+4.000 EA
+HW1000A25
+1/4 SAE FLAT WASHER (FS)
+4.000 EA
+HW1003A50
+LOCKWASHER,1/2",EXT.TOOTHZINC PLATED
+1.000 EA
+51XN1032A04
+10-32 X 0.25 HX WS SL SR
+2.000 EA
+XY1032A02
+10-32 HEX NUT DIRECTIONAL SERRATION
+2.000 EA
+11XW1032G06
+10-32 X .38, TAPTITE II, HEX WSHR SLTD U
+1.000 EA
+HW3001B01
+BRASS CUP WASHER, FOR #10 SCREW
+1.000 EA
+LD5000A04
+LEAD ASSY, ML1400DF14 W/(2) #10 RING 9"
+1.000 EA
+LD5000A05
+LEAD ASSY, JUMPER FOR CAP
+1.000 EA
+HW3020E04
+1/8 X 3/8 A GROOVE PIN   (DRIV-LOCK #118
+2.000 EA
+G8CB4500A02
+G8-272 BASE COVER,STPD  X PLATED
+1.000 EA
+51XW0832A07
+8-32 X .44, TAPTITE II, HEX WSHR SLTD SE
+2.000 EA
+RM1005A01SP
+BUMPER-  #2089 (R-R CO)
+4.000 EA
+15XF1032A10
+10-32X5/8 PIN HD PHL TY FSEE JT
+4.000 EA
+LD5001A02
+CORD & PLUG ASSY 18-3 SJT .33 DIA. 10 AM
+1.000 EA
+WD4102A01
+SR-6L-1 HEYCO STRN RELIEF OR 23MPO6L10 M
+1.000 EA
+G8EP3900A01SP
+ENDPLATE, MACH
+2.000 EA
+HW5100A06
+W2420-025 WVY WSHR (WB)
+2.000 EA
+HA1000A34
+DR2463A .02 BRG GUARD B N
+2.000 EA
+HA1025A03
+FELT WSH 2.1875 OD X 1.170 ID X .25 #321
+2.000 EA
+
+## Page 5
+
+Page 5 of 10
+                                                                  Product Information Packet: 333B - .75HP,3600RPM,1PH,60HZ,3524C,BUFF
+Parts List (continued)
+Part Number
+Description
+Quantity
+19XW2520A12
+SCREW,1/4-20X3/4 TAPTITE-II OR ROLOC 91
+8.000 EA
+HA3100A14
+THRUBOLT 10-32 X 7.875
+4.000 EA
+XY1032A02
+10-32 HEX NUT DIRECTIONAL SERRATION
+4.000 EA
+HA6098
+WHEEL FLANGE, CAST
+4.000 EA
+XY7510A12SP
+3/4-10 NUT R.H. HEX (NC) ZINC PLATED
+1.000 EA
+XY7510A62SP
+3/4-10 NUT L.H. HEX (NC) (F/S)
+1.000 EA
+RM1010A06
+VNYL CAP 1.125-14 701-89  BLACK  S/R  Q=
+2.000 EA
+HA2048A01
+G8-27 SP 1-1/4 DIA C.R.ST(WELKER)
+2.000 EA
+MG2000A02
+RUST VETO-377-HF HOUGHTON
+0.001 GA
+SP9000SP
+80600BJ A-H OR 1520237-2 TYCO;2PST,125/2
+1.000 EA
+WD4006B01
+TYPE O/B+ 3M SCOTCHLOK WIRE   CONNECTOR
+1.000 EA
+HA6053A01ZP
+CLAMP, CAPACITOR 2" DIA, WHITE ZINC PLAT
+1.000 EA
+MJ1000A02
+GREASE, MOBIL POLYREX EM - 124047
+0.050 LB
+85XU0407A04
+#4-7 X 1/4 DRIVE PIN
+2.000 EA
+LB1056
+LABEL,TIME DELAY FUSE,(POLY-STIK-S)
+1.000 EA
+LB1009N
+LABEL,ROTATION DIRECTION (ON ROLLS)
+1.000 EA
+LB1091
+LABEL, WARNING BUFFERS
+1.000 EA
+LC0279A01
+1PH, DV, FIX, GRINDER, CONN FOR LV
+1.000 EA
+MG1000G01
+MUNSELL 5.93PB 3.81/ 2.71
+0.017 GA
+LB1119N
+WARNING LABEL
+1.000 EA
+NP3352L
+ALUM NAMEPLATE - BALDOR BUFFER NO LOGOS
+1.000 EA
+37PA1016
+PKG GRP, PRINT       PK1035A06
+1.000 EA
+MN906
+Baldor Buffer  6/13
+1.000 EA
+
+## Page 6
+
+Page 6 of 10
+                                                                  Product Information Packet: 333B - .75HP,3600RPM,1PH,60HZ,3524C,BUFF
+Accessories
+Part Number
+Description
+Multiplier
+GA16
+PEDESTAL INDUSTRIAL, CAST IRON 6" - 10"
+A8
+GA14
+PEDESTAL FABRICATED STEEL W/SHELVES
+A8
+GA20
+PEDESTAL INDUSTRIAL, CAST IRON 8"-14"
+A8
+GA20E
+PEDESTAL LIGHT INDUSTRIAL,STEEL
+A8
+A82
+8" COTTON BUFFING WHEEL 3/4 " BORE
+A8
+BQ1-015-CC
+1PH Brake, NEMA 1,110-125 VAC, 50/60Hz
+P1
+BQ1-015-CP
+1PH Brake, Panel 110-125 VAC, 50/60 Hz
+P1
+
+## Page 7
+
+Page 7 of 10
+                                                                  Product Information Packet: 333B - .75HP,3600RPM,1PH,60HZ,3524C,BUFF
+No performance data has been
+assigned to this product.
+
+## Page 8
+
+Page 8 of 10
+                                                                  Product Information Packet: 333B - .75HP,3600RPM,1PH,60HZ,3524C,BUFF
+
+## Page 9
+
+Page 9 of 10
+                                                                  Product Information Packet: 333B - .75HP,3600RPM,1PH,60HZ,3524C,BUFF
