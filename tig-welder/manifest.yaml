@@ -1,0 +1,39 @@
+# format=machine-manifest
+
+machine: tig-welder
+display_name: Miller Dynasty 210 AC/DC TIG welder (Auto-Line, 120-480 V)
+
+# Local documents:
+#   miller-dynasty-210-OM-290023E.pdf   Miller owner's manual OM-290023E (2025-09), current Dynasty 210 (OM-270536 covers older serials)
+
+# Registered web links — cite by id; content lives on the external site unless
+# mirrored under web/*.md or committed as a local PDF + .md pair.
+web:
+  - id: miller-dynasty-210-product
+    title: Miller Dynasty 210 product page
+    url: https://www.millerwelds.com/en-us/equipment/welders/tig-gtaw/dynasty/dynasty-210-m30020/dynasty-210-907816
+    kind: reference
+    format: page
+    notes: Lists every owner's manual revision (OM-270536 A-Q, OM-290023 B-E); spec sheet AD/4.81
+    retrieved: 2026-12-07
+  - id: miller-dynasty-210-cps
+    title: Miller Dynasty 210 CPS (complete package) product page
+    url: https://www.millerwelds.com/en-us/equipment/welders/tig-gtaw/dynasty/dynasty-210-m30020/dynasty-210-cps-907816001
+    kind: reference
+    format: page
+    notes: Package contents (torch, foot control, consumables kit)
+    retrieved: 2026-12-07
+  - id: miller-manuals-lookup
+    title: Miller owner's manual lookup by model and serial number
+    url: https://www.millerwelds.com/en-us/support/manuals-and-parts
+    kind: reference
+    format: page
+    notes: Confirms the manual revision for our serial number
+    retrieved: 2026-12-07
+  - id: purchase-list-sheet
+    title: CHIP Equipment - Purchase Lists & Maintenance, TIG Welder tab (Google Sheet)
+    url: https://docs.google.com/spreadsheets/d/1Jvj1QprOdbAly1tXXc7k_fdsHQdv2QiQeZu4yF_q6Z8/edit#gid=16
+    kind: reference
+    format: page
+    notes: Buy list and maintenance schedule built from the in-repo manual. Prices as of 2026-12-07
+    retrieved: 2026-12-07
