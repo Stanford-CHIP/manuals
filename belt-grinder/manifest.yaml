@@ -1,0 +1,33 @@
+# format=machine-manifest
+
+machine: belt-grinder
+display_name: Burr King X400 2 x 48 in two-wheel belt grinder (metal shop)
+
+# Local documents:
+#   burr-king-x400-manual.pdf       Burr King X400 instruction manual (cover dated Dec 2022; parts list Rev A)
+#   burr-king-x400-schematics.pdf   Burr King X400 exploded view and parts list (July 2022, SKU 24820)
+
+# Registered web links — cite by id; content lives on the external site unless
+# mirrored under web/*.md or committed as a local PDF + .md pair.
+web:
+  - id: burrking-x400-product
+    title: Burr King Model X400 product page
+    url: https://www.burrking.com/product/model-x400-prosumer-belt-grinder-2-x-48-belt/
+    kind: reference
+    format: page
+    notes: Accessories, contact wheels, belts
+    retrieved: 2026-12-07
+  - id: burrking-manuals
+    title: Burr King product manuals and parts breakdowns
+    url: https://burrking.com/parts-break-down/
+    kind: reference
+    format: page
+    notes: Source of both PDFs
+    retrieved: 2026-12-07
+  - id: purchase-list-sheet
+    title: CHIP Equipment - Purchase Lists & Maintenance, Belt Grinder tab (Google Sheet)
+    url: https://docs.google.com/spreadsheets/d/1Jvj1QprOdbAly1tXXc7k_fdsHQdv2QiQeZu4yF_q6Z8/edit#gid=17
+    kind: reference
+    format: page
+    notes: Buy list and maintenance schedule built from the in-repo manual. Prices as of 2026-12-07
+    retrieved: 2026-12-07

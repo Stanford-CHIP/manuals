@@ -1,0 +1,32 @@
+# format=machine-manifest
+
+machine: mig-welder
+display_name: Miller Multimatic 215 PRO multiprocess welder (MIG, flux-core, stick, DC TIG)
+
+# Local documents:
+#   miller-multimatic-215-pro-OM-298868B.pdf   Miller owner's manual OM-298868B (2026-04)
+
+# Registered web links — cite by id; content lives on the external site unless
+# mirrored under web/*.md or committed as a local PDF + .md pair.
+web:
+  - id: miller-multimatic-215-pro-product
+    title: Miller Multimatic 215 PRO product page
+    url: https://www.millerwelds.com/en-US/equipment/welders/multiprocess/multimatic/multimatic-215-pro-m30091/multimatic-215-pro-907840
+    kind: reference
+    format: page
+    notes: Spec sheet, accessories and consumables; owner's manual revision depends on serial number
+    retrieved: 2026-12-07
+  - id: miller-manuals-lookup
+    title: Miller owner's manual lookup by model and serial number
+    url: https://www.millerwelds.com/en-us/support/manuals-and-parts
+    kind: reference
+    format: page
+    notes: Confirms the manual revision for our serial number
+    retrieved: 2026-12-07
+  - id: purchase-list-sheet
+    title: CHIP Equipment - Purchase Lists & Maintenance, MIG Welder tab (Google Sheet)
+    url: https://docs.google.com/spreadsheets/d/1Jvj1QprOdbAly1tXXc7k_fdsHQdv2QiQeZu4yF_q6Z8/edit#gid=15
+    kind: reference
+    format: page
+    notes: Buy list and maintenance schedule built from the in-repo manual. Prices as of 2026-12-07
+    retrieved: 2026-12-07

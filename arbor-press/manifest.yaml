@@ -1,0 +1,32 @@
+# format=machine-manifest
+
+machine: arbor-press
+display_name: Dake Model 1 (901006) 3-ton single leverage arbor press (2 units, metal shop and common tools)
+
+# Local documents:
+#   web/dake-model-1-manual.md   Frozen excerpts of the Dake Model 1 instructional manual (REV012021); no PDF available from Dake/Laguna
+
+# Registered web links — cite by id; content lives on the external site unless
+# mirrored under web/*.md or committed as a local PDF + .md pair.
+web:
+  - id: grainger-40f018
+    title: Grainger 40F018, Dake 901006 arbor press (our purchase)
+    url: https://www.grainger.com/product/40F018
+    kind: reference
+    format: page
+    notes: Specs, includes slotted table plate and friction brake; sell sheet linked on page
+    retrieved: 2026-12-07
+  - id: laguna-dake-manuals
+    title: Laguna Tools machine manuals (Dake arbor presses list no documentation)
+    url: https://lagunatools.com/resources/machine-manuals/
+    kind: reference
+    format: page
+    notes: Dake is now part of Laguna Tools; dakecorp.com redirects there
+    retrieved: 2026-12-07
+  - id: purchase-list-sheet
+    title: CHIP Equipment - Purchase Lists & Maintenance, Arbor Press tab (Google Sheet)
+    url: https://docs.google.com/spreadsheets/d/1Jvj1QprOdbAly1tXXc7k_fdsHQdv2QiQeZu4yF_q6Z8/edit#gid=18
+    kind: reference
+    format: page
+    notes: Buy list and maintenance schedule. Prices as of 2026-12-07
+    retrieved: 2026-12-07
